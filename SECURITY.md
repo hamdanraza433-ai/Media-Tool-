@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Security fixes are prioritized for the latest published APK release (`1.1.x`). Older builds may not receive fixes.
+Security fixes are prioritized for the latest published APK release (`1.2.x`). Older builds may not receive fixes.
 
 ## Reporting a vulnerability
 
